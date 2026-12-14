@@ -1,2 +1,2 @@
 Repository baru dari PC lokal
-Belajar reset da revert
+Belajar reset dan revert
